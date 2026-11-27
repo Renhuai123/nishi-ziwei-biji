@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>倪师紫微 · 三家 AI 的学习笔记</title><style>
+:root{--ink:#1f2430;--mut:#6b7280;--line:#e3e5ea;--bg:#f6f5f1;--card:#fff;--ds:#2f6fb5;--km:#b4572b;--as:#2d8a6b;--ai:#6b4fb3;--aibg:#f4f0fb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+header,section{max-width:1500px;margin:0 auto;padding:20px 28px}header{padding-top:36px}
+.eyebrow{margin:0;color:var(--mut);font-size:13px;letter-spacing:.12em}h1{margin:4px 0 8px;font-size:26px;line-height:1.3}
+h2{margin:8px 0 12px;font-size:19px;border-left:4px solid var(--ink);padding-left:10px}h3{margin:18px 0 8px;font-size:16px}
+.lede{margin:0;color:#3b4252;max-width:60em}.note,.legend{color:var(--mut);font-size:13.5px;max-width:70em}
+small{display:block;color:var(--mut);font-weight:400;font-size:12px}td small{display:inline}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
+thead th{font-size:14.5px;border-bottom:2px solid var(--line)}tbody th{white-space:nowrap;color:#3b4252;font-weight:600;width:11em}
+.sum td{width:29%}.ver{table-layout:fixed;min-width:1000px}.ver th:first-child{width:17%}.ver th:nth-child(2),.ver th:nth-child(3),.ver th:nth-child(4){width:14%}.ver th:nth-child(5){width:29%}.ver th:last-child{width:12%}.ver td:first-child,.ver td:last-child{font-weight:600}
+.v-ok{color:#1c7c4a}.v-may{color:#a86a00}.v-no{color:#b3261e}.bad{color:#b3261e}.warn{color:#a86a00}
+th.c-deepseek,.colhead.c-deepseek{border-top:4px solid var(--ds)}th.c-kimi,.colhead.c-kimi{border-top:4px solid var(--km)}th.c-astra,.colhead.c-astra{border-top:4px solid var(--as)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(300px,1fr));gap:10px 12px;overflow-x:auto}
+.colhead{background:var(--card);padding:10px 14px;font-weight:700;border-radius:6px;position:sticky;top:0;z-index:2;box-shadow:0 1px 0 var(--line)}
+.rowtitle{grid-column:1/-1;margin-top:14px;font-weight:700;font-size:15px;color:#3b4252;display:flex;gap:10px;align-items:baseline}
+.rowtitle small{display:inline}.cellbox{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.cellbox.aibox{background:var(--aibg);border-color:#ddd3f3}.ttl{margin:0;font-size:17px;font-weight:700}
+.cue{margin:14px 0 6px;font-weight:700;color:#3b4252}.cue:first-child{margin-top:0}
+.item{padding:8px 0;border-top:1px dashed var(--line)}.item p{margin:4px 0 0}.item.ai{border-top-color:#d6cbee}
+.chip{display:inline-block;margin-right:6px;padding:0 7px;border-radius:10px;font-size:12px;line-height:20px;background:#eceef2;color:#3b4252;white-space:nowrap}
+.k-say{background:#e6eef8;color:#234e80}.k-board{background:#e2f2e9;color:#1c6a45}.k-inset{background:#fbe9d9;color:#8a4a12}.k-ai{background:#e6dcf7;color:#4b3491}
+.chip.bad{background:#fbe3e1;color:#b3261e}.chip.warn{background:#fbefd3;color:#8a5a00}.where{color:var(--mut);font-size:12.5px;margin-right:6px}
+.q-ok{border-bottom:2px solid #5fb88a}.q-scr{border-bottom:2px solid #5a8fd6}.q-far{border-bottom:2px solid #e0a52c;background:#fff8e6}.q-bad{border-bottom:2px solid #d9534a;background:#fdecea}
+figure{margin:0 0 14px}figure img.svg{width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;cursor:zoom-in}figcaption{font-size:13px;margin-top:4px}
+pre{white-space:pre-wrap;font-size:11.5px;background:#f3f4f6;padding:8px;border-radius:6px;overflow-wrap:anywhere}ul{margin:0;padding-left:1.2em}
+.mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.m{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.m img{width:100%;display:block;cursor:zoom-in}.m div{padding:8px 10px}.m p{margin:4px 0 0}.no{display:inline-block;min-width:22px;text-align:center;margin-right:6px;background:var(--ink);color:#fff;border-radius:4px;font-size:12px;line-height:20px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 3px 0 2px;border:2px solid #c3c7cf;vertical-align:-1px}
+.dot.c-deepseek.on{background:var(--ds);border-color:var(--ds)}.dot.c-kimi.on{background:var(--km);border-color:var(--km)}.dot.c-astra.on{background:var(--as);border-color:var(--as)}
+#lb{display:none;position:fixed;inset:0;background:rgba(15,17,22,.88);z-index:9;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:96vw;max-height:94vh;background:#fff;border-radius:6px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.colhead{position:static}header,section{padding:14px}}
+
+.foot{max-width:1180px;margin:30px auto 50px;padding:14px 28px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+.nav{font-size:14px;margin:0 0 10px}.nav a{display:inline-block;margin:0 6px 6px 0;padding:3px 10px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:#234e80}
+.nav a.w-astra{color:#1f5e49;border-color:#1f5e4955}.nav a.w-kimi{color:#8a4320;border-color:#8a432055}.nav a.w-deepseek{color:#234e80;border-color:#234e8055}
+
+.home{max-width:980px}.how li{margin:6px 0}
+.ep{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0}
+.epname{min-width:210px}.epname b{font-size:20px;margin-right:10px}.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;padding:7px 14px;border-radius:6px;border:1px solid var(--line);text-decoration:none;font-size:14.5px;background:#fff;color:#1f2430}
+.btn.main{background:#1f2430;color:#fff;border-color:#1f2430;font-weight:700}
+.btn.w-astra{color:#1f5e49;border-color:#1f5e4966}.btn.w-kimi{color:#8a4320;border-color:#8a432066}.btn.w-deepseek{color:#234e80;border-color:#234e8066}
+.ai-tag{background:var(--aibg);color:var(--ai);padding:0 6px;border-radius:4px}</style><body>
+<header><p class="eyebrow">学习笔记 · 倪海厦《天纪》紫微斗数部分</p><h1>倪师紫微 · 三家 AI 的学习笔记</h1>
+<p class="lede">三家 AI（GPT-6.2 Astra、Kimi K3.1 Pro、DeepSeek V4.1 Flash）各自一集一集地看倪海厦老师《天纪》里讲紫微斗数的 17 集课堂录像，
+每句字幕配一张画面，边看边记康奈尔笔记。三家互相看不到对方的笔记，学完再并排对照。</p></header>
+<section class="home"><h2>从这里开始看</h2>
+<div class="ep"><div class="epname"><b>P01</b><span class="where">紫微部分第 1 集 · 39:01 · 847 句</span></div><div class="btns"><a class="btn main" href="duizhao/P01.html">三家并排对照</a><a class="btn w-astra" href="biji/P01-Astra.html">Astra 的康奈尔笔记</a><a class="btn w-kimi" href="biji/P01-Kimi.html">Kimi 的康奈尔笔记</a><a class="btn w-deepseek" href="biji/P01-DeepSeek.html">DeepSeek 的康奈尔笔记</a></div></div><div class="ep"><div class="epname"><b>P03</b><span class="where">紫微部分第 2 集 · 68:40 · 1659 句</span></div><div class="btns"><a class="btn main" href="duizhao/P03.html">三家并排对照</a><a class="btn w-astra" href="biji/P03-Astra.html">Astra 的康奈尔笔记</a><a class="btn w-kimi" href="biji/P03-Kimi.html">Kimi 的康奈尔笔记</a><a class="btn w-deepseek" href="biji/P03-DeepSeek.html">DeepSeek 的康奈尔笔记</a></div></div>
+<p class="note">已经放上来 2 集，还有 15 集在学，学完一集放一集。</p></section>
+<section class="home"><h2>怎么读</h2><ul class="how">
+<li><b>倪师讲的</b>：每一条都带时间码和原话，可以回到视频里核对。板书、口述分开记。</li>
+<li><span class="ai-tag">AI 领悟 / AI 的推演</span>：紫色底的，是 AI 自己的理解和推演，<b>不是倪师讲的</b>，可能有错。</li>
+<li><b>三家并排对照</b>：三家都记到的更可靠；只有一家记到的、三家说法不一样的，要回到画面再核，核不出就照实写「无法确定」。</li>
+<li><b>康奈尔笔记</b>：左栏是线索（提示问句），右栏是笔记，配当时的课堂画面；每块下面有小结，最后是全集总结。</li>
+</ul></section><footer class="foot"><p>课堂画面出自倪海厦老师《天纪》教学录像，这里用的是缩略图，只为说明笔记记的是哪一刻；版权归原权利人。</p><p>笔记由三家 AI 各自写成。程序只核了格式（时间码、引的原话对不对得上字幕），意思对不对没有人逐条核过；紫色底的「AI 领悟」「AI 的推演」是 AI 自己的想法，不是倪师讲的。</p></footer>
+<p class="foot" style="border:0;margin-top:-30px">最近更新：2026-11-28 07:19</p></body></html>

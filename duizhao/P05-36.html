@@ -1,0 +1,95 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P05 第 36 块 · 三家对照</title><style>
+.foot{max-width:1180px;margin:30px auto 50px;padding:14px 28px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+.nav{font-size:14px;margin:0 0 10px}.nav a{display:inline-block;margin:0 6px 6px 0;padding:3px 10px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;color:#234e80}
+.nav a.w-astra{color:#1f5e49;border-color:#1f5e4955}.nav a.w-kimi{color:#8a4320;border-color:#8a432055}.nav a.w-deepseek{color:#234e80;border-color:#234e8055}
+
+:root{--ink:#1f2430;--mut:#6b7280;--line:#e3e5ea;--bg:#f6f5f1;--card:#fff;--ds:#2f6fb5;--km:#b4572b;--as:#2d8a6b;--ai:#6b4fb3;--aibg:#f4f0fb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+header,section{max-width:1500px;margin:0 auto;padding:20px 28px}header{padding-top:36px}
+.eyebrow{margin:0;color:var(--mut);font-size:13px;letter-spacing:.12em}h1{margin:4px 0 8px;font-size:26px;line-height:1.3}
+h2{margin:8px 0 12px;font-size:19px;border-left:4px solid var(--ink);padding-left:10px}h3{margin:18px 0 8px;font-size:16px}
+.lede{margin:0;color:#3b4252;max-width:60em}.note,.legend{color:var(--mut);font-size:13.5px;max-width:70em}
+small{display:block;color:var(--mut);font-weight:400;font-size:12px}td small{display:inline}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:14px}
+thead th{font-size:14.5px;border-bottom:2px solid var(--line)}tbody th{white-space:nowrap;color:#3b4252;font-weight:600;width:11em}
+.sum td{width:29%}.ver{table-layout:fixed;min-width:1000px}.ver th:first-child{width:17%}.ver th:nth-child(2),.ver th:nth-child(3),.ver th:nth-child(4){width:14%}.ver th:nth-child(5){width:29%}.ver th:last-child{width:12%}.ver td:first-child,.ver td:last-child{font-weight:600}
+.v-ok{color:#1c7c4a}.v-may{color:#a86a00}.v-no{color:#b3261e}.bad{color:#b3261e}.warn{color:#a86a00}
+th.c-deepseek,.colhead.c-deepseek{border-top:4px solid var(--ds)}th.c-kimi,.colhead.c-kimi{border-top:4px solid var(--km)}th.c-astra,.colhead.c-astra{border-top:4px solid var(--as)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(300px,1fr));gap:10px 12px;overflow-x:auto}
+.colhead{background:var(--card);padding:10px 14px;font-weight:700;border-radius:6px;position:sticky;top:0;z-index:2;box-shadow:0 1px 0 var(--line)}
+.rowtitle{grid-column:1/-1;margin-top:14px;font-weight:700;font-size:15px;color:#3b4252;display:flex;gap:10px;align-items:baseline}
+.rowtitle small{display:inline}.cellbox{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.cellbox.aibox{background:var(--aibg);border-color:#ddd3f3}.ttl{margin:0;font-size:17px;font-weight:700}
+.cue{margin:14px 0 6px;font-weight:700;color:#3b4252}.cue:first-child{margin-top:0}
+.item{padding:8px 0;border-top:1px dashed var(--line)}.item p{margin:4px 0 0}.item.ai{border-top-color:#d6cbee}
+.chip{display:inline-block;margin-right:6px;padding:0 7px;border-radius:10px;font-size:12px;line-height:20px;background:#eceef2;color:#3b4252;white-space:nowrap}
+.k-say{background:#e6eef8;color:#234e80}.k-board{background:#e2f2e9;color:#1c6a45}.k-inset{background:#fbe9d9;color:#8a4a12}.k-ai{background:#e6dcf7;color:#4b3491}
+.chip.bad{background:#fbe3e1;color:#b3261e}.chip.warn{background:#fbefd3;color:#8a5a00}.where{color:var(--mut);font-size:12.5px;margin-right:6px}
+.q-ok{border-bottom:2px solid #5fb88a}.q-scr{border-bottom:2px solid #5a8fd6}.q-far{border-bottom:2px solid #e0a52c;background:#fff8e6}.q-bad{border-bottom:2px solid #d9534a;background:#fdecea}
+figure{margin:0 0 14px}figure img.svg{width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;cursor:zoom-in}figcaption{font-size:13px;margin-top:4px}
+pre{white-space:pre-wrap;font-size:11.5px;background:#f3f4f6;padding:8px;border-radius:6px;overflow-wrap:anywhere}ul{margin:0;padding-left:1.2em}
+.mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.m{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.m img{width:100%;display:block;cursor:zoom-in}.m div{padding:8px 10px}.m p{margin:4px 0 0}.no{display:inline-block;min-width:22px;text-align:center;margin-right:6px;background:var(--ink);color:#fff;border-radius:4px;font-size:12px;line-height:20px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 3px 0 2px;border:2px solid #c3c7cf;vertical-align:-1px}
+.dot.c-deepseek.on{background:var(--ds);border-color:var(--ds)}.dot.c-kimi.on{background:var(--km);border-color:var(--km)}.dot.c-astra.on{background:var(--as);border-color:var(--as)}
+#lb{display:none;position:fixed;inset:0;background:rgba(15,17,22,.88);z-index:9;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:96vw;max-height:94vh;background:#fff;border-radius:6px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.colhead{position:static}header,section{padding:14px}}
+</style><body>
+<header><p class="nav"><a href="../index.html">← 首页</a><a href="../duizhao/P05.html">P05 三家并排对照</a><a class="w-astra" href="../biji/P05-Astra.html">Astra 的笔记</a><a class="w-kimi" href="../biji/P05-Kimi.html">Kimi 的笔记</a><a class="w-deepseek" href="../biji/P05-DeepSeek.html">DeepSeek 的笔记</a></p><p class="eyebrow">三家学习 · P05 · <a href="P05.html">回全集对照</a> · <a href="P05-35.html">← 上一块</a></p><h1>P05 第 36 块：三家各学各的，并排对照</h1>
+<p class="lede">材料：字幕第 1401–1403 句（58:07–58:16），每句一张图，共 3 张。三家拿到的文字和图完全相同，互相看不到对方的笔记。</p></header>
+<section><h2>一眼看懂</h2><div class="scroll"><table class="sum"><thead><tr><th></th><th class="c-deepseek">DeepSeek V4.1 Flash<small>思考 max · 接口</small></th><th class="c-kimi">Kimi K3.1 Pro<small>max · 接口</small></th><th class="c-astra">GPT-6.2 Astra<small>Max · 桌面端</small></th></tr></thead><tbody>
+<tr><th>交卷</th><td>已交，JSON 合法</td><td>已交，JSON 合法</td><td>已交，JSON 合法</td></tr>
+<tr><th>用时</th><td>0 分 30 秒</td><td>2 分 12 秒</td><td>—</td></tr>
+<tr><th>实际扣费</th><td>—</td><td>—</td><td>—</td></tr>
+<tr><th>用量（token）</th><td>输入 106,784，输出 6,538（其中思考 5,087）</td><td>输入 114,011，输出 4,135（其中思考 3,110）</td><td>没有记录</td></tr>
+<tr><th>「倪师讲的」</th><td>3 条<small>（口述 3、板书 0、小图 0）</small></td><td>3 条<small>（口述 2、板书 1、小图 0）</small></td><td>3 条<small>（口述 3、板书 0、小图 0）</small></td></tr>
+<tr><th>3 句里记到了几句</th><td>3 / 3</td><td>3 / 3</td><td>3 / 3</td></tr>
+<tr><th>时间码</th><td>3 条对，全对</td><td>3 条对，全对</td><td>3 条对，全对</td></tr>
+<tr><th>引的原话</th><td>3 处：3 处一字不差</td><td>3 处：3 处一字不差</td><td>3 处：3 处一字不差</td></tr>
+<tr><th>「AI 领悟」</th><td>4 条<small>（自己标了「用了课外知识」的 0 条）</small></td><td>5 条<small>（自己标了「用了课外知识」的 0 条）</small></td><td>2 条<small>（自己标了「用了课外知识」的 0 条）</small></td></tr>
+<tr><th>画的图</th><td>1 张<small>（还原老师的 0、自己总结的 1；能正常显示 1）</small></td><td>0 张<small>（还原老师的 0、自己总结的 0；能正常显示 0）</small></td><td>0 张<small>（还原老师的 0、自己总结的 0；能正常显示 0）</small></td></tr>
+<tr><th>自己说「看不清」</th><td>2 处</td><td>1 处</td><td>1 处</td></tr>
+</tbody></table></div><p class="note">这张表里的数全是程序数出来的，只管「格式守没守规矩」，不管「意思对不对」。意思对不对、黑板字读得准不准，看下面「回看画面核对」。</p></section>
+<section><h2>三家的笔记，并排看</h2><p class="legend"><span class="chip k-say">口述</span>老师说的 <span class="chip k-board">板书</span>黑板上的粉笔字 <span class="chip k-inset">小图</span>作者后期贴的字　<span class="q-ok">「绿底线」</span>和字幕文件一字不差　<span class="q-scr">「蓝底线」</span>照画面上的字幕写（已登记错字）　<span class="q-far">「黄底线」</span>有这句但标错了句　<span class="q-bad">「红底线」</span>字幕文件里找不到</p>
+<div class="grid">
+<div class="colhead c-deepseek">DeepSeek V4.1 Flash<small>思考 max · 接口</small></div>
+<div class="colhead c-kimi">Kimi K3.1 Pro<small>max · 接口</small></div>
+<div class="colhead c-astra">GPT-6.2 Astra<small>Max · 桌面端</small></div>
+<div class="rowtitle">小标题</div>
+<div class="cellbox "><p class="ttl">玩笑可说，实例不用，休息</p></div>
+<div class="cellbox "><p class="ttl">羊虎趣谈与实例无用</p></div>
+<div class="cellbox "><p class="ttl">羊虎之喻，实例不用</p></div>
+<div class="rowtitle">倪师讲的<small>每条带句号、时间码、原话</small></div>
+<div class="cellbox "><p class="cue">本块如何收束上半段？</p><div class="item"><span class="chip k-say">口述</span><span class="where">第 1401 句 · 58:07–58:08</span><p>老师说这件事好玩，可以说说：<span class="q-ok" title="和字幕文件一字不差">「那好玩可以说说」</span>。</p></div><div class="item"><span class="chip k-say">口述</span><span class="where">第 1402 句 · 58:08–58:15</span><p>老师强调真的实例上不用：<span class="q-ok" title="和字幕文件一字不差">「真的我们在实例上面没有用」</span>。</p></div><div class="item"><span class="chip k-say">口述</span><span class="where">第 1403 句 · 58:16–58:16</span><p>随后宣布暂停：<span class="q-ok" title="和字幕文件一字不差">「我们休息一下」</span>。</p></div></div>
+<div class="cellbox "><p class="cue">羊入虎口的配对话题怎样收束？</p><div class="item"><span class="chip k-say">口述</span><span class="where">第 1401–1402 句 · 58:07–58:15</span><p>承接上块廉贞、天相相遇及“羊入虎口不一定”的话题，老师补说<span class="q-ok" title="和字幕文件一字不差">「那好玩可以说说」</span>，随后再说<span class="q-ok" title="和字幕文件一字不差">「真的我们在实例上面没有用」</span>。这里未另举实例，也未继续给出配对规则。</p></div><div class="item"><span class="chip k-board">板书</span><span class="where">第 1401–1402 句 · 58:07–58:15</span><p>两张图中，老师持续擦黑板；板面只剩擦痕及极淡的旧板残迹，未见本块新增且可稳妥辨认的粉笔字。</p></div><p class="cue">本段最后怎样结束？</p><div class="item"><span class="chip k-say">口述</span><span class="where">第 1403 句 · 58:16–58:16</span><p>老师以<span class="q-ok" title="和字幕文件一字不差">「我们休息一下」</span>结束本段，未再接星曜、宫位或相法内容；此句画面为黑屏。</p></div></div>
+<div class="cellbox "><p class="cue">刚才的说法，实际批例时用吗？</p><div class="item"><span class="chip k-say">口述</span><span class="where">第 1401 句 · 58:07–58:08</span><p>倪师擦着黑板说<span class="q-ok" title="和字幕文件一字不差">「那 好玩可以说说」</span>。</p></div><div class="item"><span class="chip k-say">口述</span><span class="where">第 1402 句 · 58:08–58:15</span><p>说到实际批例，他补了一句<span class="q-ok" title="和字幕文件一字不差">「真的 我们在实例上面没有用」</span>。</p></div><p class="cue">这一集怎样收尾？</p><div class="item"><span class="chip k-say">口述</span><span class="where">第 1403 句 · 58:16–58:16</span><p>画面转黑，底部字幕是<span class="q-ok" title="和字幕文件一字不差">「我们休息一下」</span>。</p></div></div>
+<div class="rowtitle">AI 领悟<small>是 AI 自己的，不是倪师讲的</small></div>
+<div class="cellbox aibox"><div class="item ai"><span class="chip k-ai">呼应前文</span><span class="chip">把握 高</span><span class="where">依据第 1393、1400、1401、1402 句</span><p>上一块末尾正以廉贞、天相配及「羊入虎口」「属老虎」作玩笑；本块马上说「那好玩可以说说」「真的我们在实例上面没有用」，等于把该段关系比喻降为趣谈，不当作实战断法。</p></div><div class="item ai"><span class="chip k-ai">归纳</span><span class="chip">把握 高</span><span class="where">依据第 1401、1402、1403 句</span><p>本块没有新增星曜、宫位或规则，只完成两件事：区分「好玩」与「实例」，然后宣布休息；可视为本集的收尾过渡。</p></div><div class="item ai"><span class="chip k-ai">疑问</span><span class="chip">把握 中</span><span class="where">依据第 1393、1400、1401、1402 句</span><p>「实例上面没有用」的范围没有在本句内明说。按前文可判断是承接廉贞天相的配对玩笑；是否还包括其他星曜配对趣谈，需要重听或看下一集才能确认。</p></div><div class="item ai"><span class="chip k-ai">推演</span><span class="chip">把握 中</span><span class="where">依据第 1401、1402 句</span><p>后续若再出现此类关系比喻或生肖玩笑，宜标为课堂趣谈层，不并入命盘判断；真正的断法仍应回到前面所说的星性、落宫、四化与命相同参，并通过实例验证。</p></div></div>
+<div class="cellbox aibox"><div class="item ai"><span class="chip k-ai">呼应前文</span><span class="chip">把握 高</span><span class="where">依据第 1401、1402 句</span><p>上块已先抛“羊入虎口”，随即连续说“不一定”，并反问廉贞也可能是羊、天相也可能是虎；本块再说“好玩可以说说”“实例上面没有用”，语境上是在进一步收回固定按星名分配羊虎的读法。至少目前不应把它列成实批规则。</p></div><div class="item ai"><span class="chip k-ai">推演</span><span class="chip">把握 中</span><span class="where">依据第 1401、1402 句</span><p>这也修正了上块留下的悬念：“刚好属老虎”不宜再被当成老师准备建立的生肖决定算法。当前较稳妥的整理是羊虎角色可闲谈、不可据本段编成固定配对公式；以后若另教生肖断法，仍须按新内容重新核对。</p></div><div class="item ai"><span class="chip k-ai">归纳</span><span class="chip">把握 高</span><span class="where">依据第 1401、1402 句</span><p>“没有用”的范围不能任意扩大：本块紧接羊虎话题，不足以否定天相的佐才、外相和性情等前述课堂内容，更不是否定整个命相同参或紫微斗数。反过来，也不能据此断言所有廉贞、天相同会都毫无判断意义。</p></div><div class="item ai"><span class="chip k-ai">疑问</span><span class="chip">把握 高</span><span class="where">依据第 1402 句</span><p>“实例”具体指婚姻配对、两星命盘同会还是一般论命案例，老师没有限定；“没有用”是从未在实例中使用、不能用于判断，还是仅指这套羊虎说法缺乏实用价值，也未展开。不能把它改写成永久排除一切生肖或星曜配对。</p></div><div class="item ai"><span class="chip k-ai">呼应前文</span><span class="chip">把握 高</span><span class="where">依据第 1401、1402 句</span><p>把“可以说的趣谈”与“实例是否可用”分开，可与P01重验证、P03重实批的方向互参；但本块没有展示任何实例来证明“没有用”，所以这只是老师的经验性排除，不是已经完成的样本检验。</p></div></div>
+<div class="cellbox aibox"><div class="item ai"><span class="chip k-ai">呼应前文</span><span class="chip">把握 高</span><span class="where">依据第 1401、1402 句</span><p>第1401句的「那」承接上一块第1393至1400句。倪师把廉贞放在「你」身上，把天相放在「她」身上，拿两人相遇比作「羊入虎口」。他两次说「不一定」，还笑说廉贞也可能是羊、天相也可能是虎。这就点明了他觉得好玩的是哪段话。</p></div><div class="item ai"><span class="chip k-ai">归纳</span><span class="chip">把握 高</span><span class="where">依据第 1402 句</span><p>上一块第1391、1392句说天相配偶在旁做佐才，讲的是她怎样帮忙。若因此就认定她在两人之间一定是羊，便多推了一步。以后读到一人廉贞、一人天相，我会保留佐才的原义，把谁占上风留作未定。</p></div></div>
+<div class="rowtitle">画的图<small>代码画的，点开可放大</small></div>
+<div class="cellbox "><figure><img class="zoom svg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4NjAnIGhlaWdodD0nMjYwJyB2aWV3Qm94PScwIDAgODYwIDI2MCc+PHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsbD0nI2Y3ZjRlYScvPjx0ZXh0IHg9JzQzMCcgeT0nMzUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtc2l6ZT0nMjInIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz5QMDUg56ysMzblnZfvvJror77loILmlLblsL7liIblsYI8L3RleHQ+PHJlY3QgeD0nNTAnIHk9JzgwJyB3aWR0aD0nMjIwJyBoZWlnaHQ9JzkwJyByeD0nMTInIGZpbGw9JyNlOGYxZmInIHN0cm9rZT0nIzRhNzhhOCcvPjx0ZXh0IHg9JzE2MCcgeT0nMTE1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXNpemU9JzIwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+5aW9546p5Y+v5Lul6K+06K+0PC90ZXh0Pjx0ZXh0IHg9JzE2MCcgeT0nMTQ1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXNpemU9JzE2JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+5om/5o6l5YmN5q616YWN5a+56Laj6LCIPC90ZXh0PjxyZWN0IHg9JzMyMCcgeT0nODAnIHdpZHRoPScyMjAnIGhlaWdodD0nOTAnIHJ4PScxMicgZmlsbD0nI2ZkZWFlYScgc3Ryb2tlPScjYjg1YjViJy8+PHRleHQgeD0nNDMwJyB5PScxMTUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtc2l6ZT0nMjAnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz7lrp7kvovkuIrpnaLmsqHmnInnlKg8L3RleHQ+PHRleHQgeD0nNDMwJyB5PScxNDUnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtc2l6ZT0nMTYnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz7kuI3ov5vlhaXlrp7miJjmlq3ms5U8L3RleHQ+PHJlY3QgeD0nNTkwJyB5PSc4MCcgd2lkdGg9JzIyMCcgaGVpZ2h0PSc5MCcgcng9JzEyJyBmaWxsPScjZWVmN2U5JyBzdHJva2U9JyM1YzkxNjAnLz48dGV4dCB4PSc3MDAnIHk9JzExOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1zaXplPScyMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPuS8keaBr+S4gOS4izwvdGV4dD48dGV4dCB4PSc3MDAnIHk9JzE0OCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1zaXplPScxNicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPuacrOmbhuaUtuadnzwvdGV4dD48bGluZSB4MT0nMjcwJyB5MT0nMTI1JyB4Mj0nMzIwJyB5Mj0nMTI1JyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMycgbWFya2VyLWVuZD0ndXJsKCNhKScvPjxsaW5lIHgxPSc1NDAnIHkxPScxMjUnIHgyPSc1OTAnIHkyPScxMjUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPSczJyBtYXJrZXItZW5kPSd1cmwoI2EpJy8+PGRlZnM+PG1hcmtlciBpZD0nYScgbWFya2VyV2lkdGg9JzgnIG1hcmtlckhlaWdodD0nOCcgcmVmWD0nNycgcmVmWT0nNCcgb3JpZW50PSdhdXRvJz48cGF0aCBkPSdNMCwwIEw4LDQgTDAsOCBaJyBmaWxsPScjNzc3Jy8+PC9tYXJrZXI+PC9kZWZzPjx0ZXh0IHg9JzQzMCcgeT0nMjIwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXNpemU9JzE2JyBmaWxsPScjNTU1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+5L6d5o2u77yaMTQwMeKAkzE0MDPvvJvliY3mrrXor63looPlj4IgMTM5M+KAkzE0MDA8L3RleHQ+PC9zdmc+" alt="AI领悟：趣谈与实例分层"><figcaption><span class="chip k-ai">AI 自己总结的</span>AI领悟：趣谈与实例分层</figcaption></figure></div>
+<div class="cellbox ">（没画）</div>
+<div class="cellbox ">（没画）</div>
+<div class="rowtitle">自己说看不清的</div>
+<div class="cellbox "><ul><li>第1至2张黑板已基本擦净，只余淡色水印、反光与残痕，未见可辨粉笔字。</li><li>第3张为全黑「我们休息一下」字幕，无板书可看。</li></ul></div>
+<div class="cellbox "><ul><li>第 1401、1402 句图中，黑板擦除后残留的极淡旧字与痕迹，无法稳妥辨读</li></ul></div>
+<div class="cellbox "><ul><li>第1401、1402句的画面里，黑板上只剩零散的粉笔痕，看不清完整的字。</li></ul></div>
+<div class="rowtitle">它登记的字幕错字<small>文字版 → 画面上</small></div>
+<div class="cellbox ">（没有登记）</div>
+<div class="cellbox ">（没有登记）</div>
+<div class="cellbox "><ul><li>第 1401 句：那好玩可以说说 → 那 好玩可以说说</li><li>第 1402 句：真的我们在实例上面没有用 → 真的 我们在实例上面没有用</li></ul></div>
+<div class="rowtitle">本块小结<small>留给它自己下一块看</small></div>
+<div class="cellbox "><p>承上段廉贞、天相的配对玩笑，老师说好玩可以说说，但实例上不用；随后宣布休息。本块是收尾过渡，没有新增星曜、排盘或断法。</p><p class="where">59 字</p></div>
+<div class="cellbox "><p>承接廉贞、天相的羊虎话题，老师以「好玩可以说说」「在实例上面没有用」收束，未再给配对规则或实例。语境上更不宜把生肖、羊虎角色编成实批公式，但也不能扩成天相星性或整盘无用。随后宣布休息；黑板只余擦痕，无新增可辨字。</p><p class="where">106 字</p></div>
+<div class="cellbox "><p>廉贞与天相两人相遇，谁是羊、谁是虎，倪师说好玩可以讲，实际批例时不用这个比喻。本集以「我们休息一下」收尾。</p><p class="where">53 字</p></div>
+</div></section>
+<section><h2>给三家的材料</h2><p class="note">右边三个圆点 = 这一句有没有被记进「倪师讲的」：<span class="dot c-deepseek on"></span>DeepSeek V4.1 Flash、<span class="dot c-kimi on"></span>Kimi K3.1 Pro、<span class="dot c-astra on"></span>GPT-6.2 Astra。空心 = 没记。图可以点开放大。</p><div class="mat">
+<div class="m"><img class="zoom" loading="lazy" src="../huamian/P05/f0104639.jpg" alt="第 1401 句的画面"><div><span class="no">1401</span><span class="where">58:07–58:08</span><span class="dot c-deepseek on" title="DeepSeek V4.1 Flash"></span><span class="dot c-kimi on" title="Kimi K3.1 Pro"></span><span class="dot c-astra on" title="GPT-6.2 Astra"></span><p>那好玩可以说说</p></div></div>
+<div class="m"><img class="zoom" loading="lazy" src="../huamian/P05/f0104762.jpg" alt="第 1402 句的画面"><div><span class="no">1402</span><span class="where">58:08–58:15</span><span class="dot c-deepseek on" title="DeepSeek V4.1 Flash"></span><span class="dot c-kimi on" title="Kimi K3.1 Pro"></span><span class="dot c-astra on" title="GPT-6.2 Astra"></span><p>真的我们在实例上面没有用</p></div></div>
+<div class="m"><img class="zoom" loading="lazy" src="../huamian/P05/f0104888.jpg" alt="第 1403 句的画面"><div><span class="no">1403</span><span class="where">58:16–58:16</span><span class="dot c-deepseek on" title="DeepSeek V4.1 Flash"></span><span class="dot c-kimi on" title="Kimi K3.1 Pro"></span><span class="dot c-astra on" title="GPT-6.2 Astra"></span><p>我们休息一下</p></div></div>
+</div></section>
+<footer class="foot"><p>课堂画面出自倪海厦老师《天纪》教学录像，这里用的是缩略图，只为说明笔记记的是哪一刻；版权归原权利人。</p><p>笔记由三家 AI 各自写成。程序只核了格式（时间码、引的原话对不对得上字幕），意思对不对没有人逐条核过；紫色底的「AI 领悟」「AI 的推演」是 AI 自己的想法，不是倪师讲的。</p></footer><div id="lb" onclick="this.classList.remove('on')"><img alt=""></div><script>document.querySelectorAll("img.zoom").forEach(function(i){i.addEventListener("click",function(){var l=document.getElementById("lb");l.firstChild.src=i.src;l.classList.add("on")})})</script></body></html>
